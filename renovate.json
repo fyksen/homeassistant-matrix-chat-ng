@@ -3,7 +3,9 @@
   "extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
   "enabledManagers": ["cargo", "dockerfile", "github-actions", "homeassistant-manifest", "pip_requirements", "rust-toolchain"],
   "mode": "full",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "dependencyDashboardApproval": false,
   "prCreation": "immediate",
   "automerge": true,
