@@ -12,7 +12,7 @@
     "hassio"
   ],
   "requirements": [
-    "regex==2026.12.31"
+    "regex==2026.12.32"
   ],
   "codeowners": [
     "@fyksen"
